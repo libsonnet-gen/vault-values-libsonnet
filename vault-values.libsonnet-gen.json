@@ -1,0 +1,10 @@
+{
+  "description": "vault Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "vault",
+    "repo": "https://helm.releases.hashicorp.com",
+    "versionLimit": 4
+  }
+}
